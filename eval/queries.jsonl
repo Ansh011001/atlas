@@ -1,0 +1,104 @@
+{"id": "q001", "query": "one-shot learning for autonomous agents when data is not i.i.d.", "relevant_documents": ["76707397-ce83-4c04-9e2c-48ce6cc5a7a3"]}
+{"id": "q002", "query": "stacked LSTM beats baseline on time series forecasting RMSE", "relevant_documents": ["6b1fbf8a-171b-4063-a6c3-81083ba0b3dd"]}
+{"id": "q003", "query": "zero-shot learning with a bidirectional mapping between visual features and class attributes", "relevant_documents": ["d76531d3-61c4-4903-8949-45cdb7abc596"]}
+{"id": "q004", "query": "notation for describing which parameters are shared, written or read across tasks in multi-task learning", "relevant_documents": ["41be47aa-3eec-4f13-94f5-09b03251329c"]}
+{"id": "q005", "query": "Gaussian process surrogate model for an expensive simulator", "relevant_documents": ["39caac71-541c-4dbd-916e-81b8aad6bca7"]}
+{"id": "q006", "query": "grammatical error correction when annotated training data is scarce", "relevant_documents": ["ba1efc3a-d608-49d7-ba01-3fa75dca40d3"]}
+{"id": "q007", "query": "neural coreference resolution evaluated on OntoNotes and GAP", "relevant_documents": ["c62645d0-84c1-4ac2-8a22-08247d71c545"]}
+{"id": "q008", "query": "channel pruning criterion that is non-decreasing as more channels are kept", "relevant_documents": ["9dec39a1-f552-4797-9980-77fb5cc3b212"]}
+{"id": "q009", "query": "multi-task deep learning to predict several user targets such as retention", "relevant_documents": ["f44e5c12-bd6b-45aa-b98b-35c23fc5d2da"]}
+{"id": "q010", "query": "synthetic training data from Unreal Engine with pixel-aligned ground truth like depth", "relevant_documents": ["7c986029-a838-4890-bb59-939f2dfcaca9"]}
+{"id": "q011", "query": "CNN classification of dermatoscopic skin lesion images with segmentation", "relevant_documents": ["15cc2404-421b-45ae-be3c-1a5762c51bd8"]}
+{"id": "q012", "query": "predicting whether tweets containing hate speech get retweeted or liked", "relevant_documents": ["fc111d17-f6b1-4004-b2da-a2e137adddc6"]}
+{"id": "q013", "query": "open-set acoustic scene classification from the DCASE 2019 challenge", "relevant_documents": ["72f3d171-4b75-46d5-87d5-8b1d70682a5c"]}
+{"id": "q014", "query": "deep reinforcement learning for resolving omitted pronouns in Chinese text", "relevant_documents": ["6595c71d-f2fc-4a37-b41a-abd6ec756646"]}
+{"id": "q015", "query": "emotion recognition in conversation with pre-training to overcome data scarcity", "relevant_documents": ["beefd4b3-9f12-4ddc-9bfd-e1453bca889b"]}
+{"id": "q016", "query": "tree search in state space where each edge runs a task-conditioned learned policy", "relevant_documents": ["262eb374-ac1a-465d-aea7-523d5c6edc70"]}
+{"id": "q017", "query": "distant supervision relation extraction with bags of sentences sharing an entity pair", "relevant_documents": ["0f0fb0f0-892a-4618-ae03-0f9f349c04d8"]}
+{"id": "q018", "query": "spoken language identification features and back-end classifiers", "relevant_documents": ["5f3412a3-2bff-41d8-b506-2871a2c26acd"]}
+{"id": "q019", "query": "user interface design for pre-annotation in clinical text annotation", "relevant_documents": ["7bf86c01-e7ce-4f90-aaca-24e0a7173844"]}
+{"id": "q020", "query": "temporal difference learning with linear function approximation viewed as splitting a quadratic form", "relevant_documents": ["6e4a4df2-c79a-40c7-830f-c4ed717cbc06"]}
+{"id": "q021", "query": "topic attention network for aspect category detection", "relevant_documents": ["ad380c94-82d2-42b1-ac9e-dd32c462c19a"]}
+{"id": "q022", "query": "when to stop beam search optimally in neural machine translation", "relevant_documents": ["d17c7576-68f1-4e30-9dbb-1bc17759f1b9"]}
+{"id": "q023", "query": "how to measure latency in simultaneous speech and text translation", "relevant_documents": ["1670320f-79ae-413d-96b9-d3abd7385b0b"]}
+{"id": "q024", "query": "bibliometric analysis of eye movement biometrics research authors and collaboration", "relevant_documents": ["fd19a122-5abf-4fdd-8e88-c377cba37c51"]}
+{"id": "q025", "query": "aspect-based sentiment analysis dataset for Persian", "relevant_documents": ["64552e95-181d-4f1d-b50d-883546453b27"]}
+{"id": "q026", "query": "thermodynamic or statistical mechanics analogy connecting word meaning and co-occurrence prediction", "relevant_documents": ["9ffdd01a-39bb-472e-9f87-dadd93966b9f"]}
+{"id": "q027", "query": "estimating distance and velocity of vehicles from a single monocular camera with deep learning", "relevant_documents": ["ac746b0b-3d49-44b3-9218-4ea27d094a0f"]}
+{"id": "q028", "query": "controller that selects and stacks shared modules to build multi-task network architectures", "relevant_documents": ["18aff5c3-36c0-4cfc-aff3-bd6e3b410484"]}
+{"id": "q029", "query": "exposure bias and loss mismatch in structured prediction with imitation learning", "relevant_documents": ["bf898e51-026f-465a-8950-0eeb898c4877"]}
+{"id": "q030", "query": "lexicon features for sentiment classification such as counts of positive and negative terms", "relevant_documents": ["8530cf6d-60d1-490b-af09-c66abe4609ba"]}
+{"id": "q031", "query": "algorithmic fairness in lending and whether group-specific score cutoffs are legal", "relevant_documents": ["9fae0b58-ce92-471a-a7a6-59a89e926bcf"]}
+{"id": "q032", "query": "cross-view training semi-supervised learning with auxiliary prediction modules", "relevant_documents": ["e5c65322-9770-4197-ab94-3c9007839e26"]}
+{"id": "q033", "query": "jointly training multilingual dependency parsers and which treebanks benefit", "relevant_documents": ["0d6b1dd9-25d5-4685-a3e2-0c7a8b99efd3"]}
+{"id": "q034", "query": "bidirectional GAN with a stochastic encoder like ALI", "relevant_documents": ["a46ae9a8-2c11-464c-9f21-ceeb0a29fac1"]}
+{"id": "q035", "query": "resource-efficient small models as an alternative to huge pretrained Transformers", "relevant_documents": ["af59f9e8-ab94-4337-a2db-977f3270178a"]}
+{"id": "q036", "query": "unsupervised domain translation framed as optimal transport", "relevant_documents": ["ff4d4e0e-0ce1-486e-a413-3dc19f92e25f"]}
+{"id": "q037", "query": "using user reviews to improve rating prediction in recommender systems", "relevant_documents": ["12d30a40-30b9-4396-9406-1ff29b9f6817"]}
+{"id": "q038", "query": "randomized stopping times to price American or Bermudan options with gradient-based optimization", "relevant_documents": ["0b96604f-fd4c-41d4-9701-888052c14e34"]}
+{"id": "q039", "query": "distinguishing risk from uncertainty in financial markets and option liquidity", "relevant_documents": ["6388a6bc-91b9-4bb4-b91a-3f871667fa7c"]}
+{"id": "q040", "query": "bounding European option prices using quoted options with different expiries", "relevant_documents": ["b302a8b1-14be-44fb-a448-1049f36fcff3"]}
+{"id": "q041", "query": "how the optimal early-exercise frontier of an Asian option responds to model parameters", "relevant_documents": ["5653d98a-98a3-4427-9358-6adc4586c66f"]}
+{"id": "q042", "query": "variable annuity pricing with static versus optimal withdrawal strategies", "relevant_documents": ["bbdbd994-6afe-4fc8-9fd7-6d98454a802e"]}
+{"id": "q043", "query": "systemic risk and financial contagion on random graph networks with capital requirements", "relevant_documents": ["0ee1d5c0-9b94-48e5-bba7-fcab01af03ee"]}
+{"id": "q044", "query": "implied volatility approximation by expanding the characteristic function around Black-Scholes", "relevant_documents": ["083fd6f4-f310-4aa7-a5fc-e2a0bd6af418"]}
+{"id": "q045", "query": "LIBOR market model with positive forward rates and analytic caplet and swaption prices", "relevant_documents": ["7c57d5ba-8449-406e-9718-28c2d953dd78"]}
+{"id": "q046", "query": "choosing a martingale measure using the risk premium in electricity or commodity markets", "relevant_documents": ["593d2185-4d40-4f5a-b65f-e21704fa1ae1"]}
+{"id": "q047", "query": "hedging contingent claims when trading only the stock using Komlos lemma", "relevant_documents": ["93b397ba-bdf6-497c-824c-2616751edf3f"]}
+{"id": "q048", "query": "polynomial approximation formula for bond prices under a CIR short rate", "relevant_documents": ["b0a1bc1a-0c42-4292-aa9c-fbd40cbc753f"]}
+{"id": "q049", "query": "GMWB variable annuity valuation and how fees charged to the policyholder change it", "relevant_documents": ["6850f440-6808-4375-b633-5cb5dd2c9dbb"]}
+{"id": "q050", "query": "market-consistent valuation of insurance liabilities by replicating portfolios over one-year periods", "relevant_documents": ["db1701fa-6a19-4401-a065-f888cf947c24"]}
+{"id": "q051", "query": "catastrophe bond pricing models for earthquakes", "relevant_documents": ["7c4661dc-aebd-4f1a-b438-ee37d5c3bdba"]}
+{"id": "q052", "query": "effect of the telegraph on market integration in historical Japan", "relevant_documents": ["588fa920-e6fb-4ccd-a2da-aeaa61484584"]}
+{"id": "q053", "query": "return risk measures with geometric BSDEs instead of monetary risk measures", "relevant_documents": ["35a3efe2-f5e0-4eef-b0d2-4a5d2f2346f7"]}
+{"id": "q054", "query": "long-horizon arbitrage where profit grows and the chance of failure shrinks exponentially with maturity", "relevant_documents": ["b1b8cb5a-49f8-4656-a20a-fc56e15dc80f"]}
+{"id": "q055", "query": "information-based asset pricing with Levy random bridges", "relevant_documents": ["ad9dea00-9b4b-43fc-a727-8fb1893834bc"]}
+{"id": "q056", "query": "stableswap-style invariant between constant product and constant sum market makers", "relevant_documents": ["13805fa7-a5fb-415d-b711-17ca68157d1d"]}
+{"id": "q057", "query": "empirical link between blockchain hash rate security and cryptocurrency prices", "relevant_documents": ["8affc015-5713-4549-8e3c-4541a53995fa"]}
+{"id": "q058", "query": "arbitrage-free extrapolation of implied variance in the wings, Roger Lee moment formula", "relevant_documents": ["6f0ad8db-6ff7-4c4d-a1a6-f619e9ba8ce4"]}
+{"id": "q059", "query": "pricing a stock loan as an optimal stopping problem", "relevant_documents": ["5a94a36e-c63d-4791-bb47-981bdd2b3ec2"]}
+{"id": "q060", "query": "Bayesian sequential detection and filtering of a hidden probability measure", "relevant_documents": ["f5080436-7270-4d22-b728-32c0f583f2fb"]}
+{"id": "q061", "query": "modified Heston stochastic volatility model where the drift explodes at time zero", "relevant_documents": ["30e8b3ab-7401-450e-8ecf-7751d7b09a6b"]}
+{"id": "q062", "query": "constant exposure funds and the effect of rolling derivatives on implied volatility", "relevant_documents": ["7977ec3f-7816-4507-8ea0-1d36f707816b"]}
+{"id": "q063", "query": "teleoperation of surgical robot arms under communication delay with motion scaling", "relevant_documents": ["b8e70d50-ec46-43e7-8f3d-89ec4ab6726f"]}
+{"id": "q064", "query": "distance metric between two robot paths sampled by arc length", "relevant_documents": ["5b6ac4b3-7241-4274-ad84-91e3eef9700a"]}
+{"id": "q065", "query": "face recognition of scuba divers underwater using image-to-image translated training data", "relevant_documents": ["e4f1a42c-1f2d-43d0-901a-6acb48af169e"]}
+{"id": "q066", "query": "robot body babbling for self-organized sensorimotor learning", "relevant_documents": ["929aee5e-e05c-4ecb-a23f-cbfa18152f9d"]}
+{"id": "q067", "query": "transfer learning from a source network by keeping target parameters close", "relevant_documents": ["58d18077-9445-4357-ae0e-e8235d5a7e90"]}
+{"id": "q068", "query": "self-supervised representation learning for data-efficient robot reinforcement learning", "relevant_documents": ["74dc5b00-ed55-4d4a-bc68-f9da481b973e"]}
+{"id": "q069", "query": "adaptive test synthesis for autonomous systems from test objectives", "relevant_documents": ["680e0f54-3811-4221-a93a-4ce07a23df5d"]}
+{"id": "q070", "query": "online motion planning in higher dimensions with generalized Voronoi graphs and BUG algorithms", "relevant_documents": ["9d538ff0-10ae-427c-84ed-0a6cc9a39ccc"]}
+{"id": "q071", "query": "tracking error bounds between a planner model and a Dubins car tracker", "relevant_documents": ["ecf74fb1-be47-4d6f-9511-cc924df982a2"]}
+{"id": "q072", "query": "ROS-based architecture for a mobile robot with sensing devices on single board computers", "relevant_documents": ["50cdd20b-c59e-4dec-8b90-7c5cbe44d181"]}
+{"id": "q073", "query": "inferring wall locations from WiFi router k-visibility maps", "relevant_documents": ["9c708520-3d6e-4dd6-bf59-cb79a98d7f3e"]}
+{"id": "q074", "query": "aligning an LLM driving agent to human driving styles with a coach agent and guidelines", "relevant_documents": ["73282568-677e-4f9c-9459-ea58e7543af1"]}
+{"id": "q075", "query": "measuring emotional state of a driver from physiological signals", "relevant_documents": ["0fec531b-d2bb-4056-8d48-b07e51309b44"]}
+{"id": "q076", "query": "multisensory embodied large language model that interacts with objects in 3D", "relevant_documents": ["c0ba76ed-23c0-43af-88b1-46fa5a142fe6"]}
+{"id": "q077", "query": "safe flocking and dynamic formation control for resource-constrained swarm robots", "relevant_documents": ["f7dc5353-f7f8-4ec5-8568-ce2933b69e86"]}
+{"id": "q078", "query": "reinforcement learning for intersection decisions with confidence estimates", "relevant_documents": ["0c0ba4e4-52a4-4270-abea-d3e9e0647eac"]}
+{"id": "q079", "query": "pose consensus for mobile manipulators using dual quaternions", "relevant_documents": ["c4972358-814a-4c4d-a395-a7eec4b72111"]}
+{"id": "q080", "query": "measuring the trajectory accuracy of a mobile robot with OptiTrack versus MATLAB kinematics", "relevant_documents": ["150a4c38-efef-44a0-9da7-7914953a702f"]}
+{"id": "q081", "query": "3D bipedal walking gaits using hybrid zero dynamics", "relevant_documents": ["2aaf4e52-e76c-4f2d-b07f-2d87ce05380b"]}
+{"id": "q082", "query": "learning a stabilizing LQR controller from a single trajectory without resets", "relevant_documents": ["6c8d28fe-13f6-4756-a3b5-369823ba3b20"]}
+{"id": "q083", "query": "compressing 3D LiDAR point cloud data with recurrent neural networks", "relevant_documents": ["ab974c7e-f486-498b-8a31-93e3558faaed"]}
+{"id": "q084", "query": "detecting false data injection attacks on power grid state estimation", "relevant_documents": ["12c4960a-da8a-4e1c-b187-4b1ff02a1bb2"]}
+{"id": "q085", "query": "lattice-based identity-based proxy re-encryption", "relevant_documents": ["dc105852-b62a-4ecb-8e5e-6be26c0702e4"]}
+{"id": "q086", "query": "tracing cross-currency trades through ShapeShift on blockchains", "relevant_documents": ["92d28be2-9708-4975-bb5c-9099629853d5"]}
+{"id": "q087", "query": "factoring RSA keys by reducing integer multiplication to SAT", "relevant_documents": ["5232ac9c-6368-4915-b63b-504381b10e7d"]}
+{"id": "q088", "query": "proof of work mining and forks in Bitcoin", "relevant_documents": ["8e53f039-49e6-45ea-950b-83bfea710420"]}
+{"id": "q089", "query": "formal security analysis of single sign-on protocols such as SAML and OAuth", "relevant_documents": ["6121e501-83dc-43e2-a647-a5b86ec8924e"]}
+{"id": "q090", "query": "protecting medical diagnosis models in the medical IoT", "relevant_documents": ["6b163f35-c087-45a1-851f-20648842da90"]}
+{"id": "q091", "query": "program obfuscation against machine learning classifiers that identify binaries", "relevant_documents": ["3d676649-c6b0-4366-9e27-960716dd1f2f"]}
+{"id": "q092", "query": "DNS security survey and the DynDNS DDoS attack", "relevant_documents": ["33b79a6f-513f-4db0-b396-b383520d17f2"]}
+{"id": "q093", "query": "secure distributed matrix multiplication capacity with colluding servers", "relevant_documents": ["b7c7e450-a014-4729-9a9c-3c349e89f7c1"]}
+{"id": "q094", "query": "detecting Mirai IoT botnet infections from packet sampling", "relevant_documents": ["4a86de52-16af-4149-a0ec-045194293ade"]}
+{"id": "q095", "query": "TLS server configuration grades and certificate warnings in the wild", "relevant_documents": ["c0a4eef9-19be-47a2-9f86-6c647d57eea1"]}
+{"id": "q096", "query": "reconstructing multi-step attacks in real time from host event traces and intrusion prevention alerts", "relevant_documents": ["173743c8-5fda-48a0-bd0e-8fdbce6d57e6"]}
+{"id": "q097", "query": "minimal cut sets of fault trees for cyber-physical systems", "relevant_documents": ["31182d8d-cc75-4877-9a59-bb0366f7c894"]}
+{"id": "q098", "query": "differential privacy for reach-avoid games with an eavesdropper on a UAV", "relevant_documents": ["d18c02e6-02de-4fe0-a2d1-595101eff54b"]}
+{"id": "q099", "query": "adversarial examples against multi-task learning models", "relevant_documents": ["0098f795-1396-4c14-aa7a-5da978e0299e"]}
+{"id": "q100", "query": "securely connecting security lattices with monotone functions for information flow", "relevant_documents": ["cf5587e4-ca28-4774-8490-fca244b1e4cb"]}
+{"id": "q101", "query": "RFID distance bounding protocol resistant to relay attacks", "relevant_documents": ["a4a7f03f-3229-4b05-975a-c87ebb505e8a"]}
+{"id": "q102", "query": "log poisoning attack on shared web hosting servers", "relevant_documents": ["3951a296-b1b4-4c68-a88a-36ca7f296ab7"]}
+{"id": "q103", "query": "reinforcement learning to automate penetration testing on a microgrid", "relevant_documents": ["c782bf7a-6bdf-4fdd-a40a-bfdbc66166ee"]}
+{"id": "q104", "query": "physical layer security with subcarrier activation patterns in OFDM", "relevant_documents": ["de2f2907-1373-4fea-b965-880eb6ca0c0c"]}
